@@ -1,6 +1,6 @@
 {
   "name": "sm64ds-mod-creator",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "SM64DS Port - Mod Creator: model viewer and character model editor",
   "main": "main.js",
   "private": true,
