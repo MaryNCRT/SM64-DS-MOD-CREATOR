@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-A model viewer and character model editor for the **Super Mario 64 DS PC port**. It brings the model viewer and the "REPLACE MODEL" editor from the UMK3 port's launcher to SM64DS's models, rigs and engine. It runs in a window styled like the port's launcher, and the window can be maximised.
+A model viewer and character model editor for the **[Super Mario 64 DS PC port](https://tangos.dev/downloads)** by **[tangos](https://github.com/tangosdev)** ([sm64ds-pc-port](https://github.com/tangosdev/sm64ds-pc-port), built on the [sm64ds-decomp](https://github.com/tangosdev/sm64ds-decomp)). The port is tangos' work; this tool is a separate mod creator for it. It brings the model viewer and the "REPLACE MODEL" editor from the UMK3 port's launcher to SM64DS's models, rigs and engine. It runs in a window styled like the port's launcher, and the window can be maximised.
 
 The mods it creates are saved straight into the game's `mods/` folder, in the format the port already reads, so you switch them on from the launcher's own **Mods** page.
 
@@ -117,9 +117,13 @@ npm run dist
 
 In development. Not yet tested in depth inside the game with imported models.
 
+## Support the SM64DS PC port
+
+The port this tool works with is made by **tangos**. If you enjoy it, support his work on Patreon: **[patreon.com/the_tango](https://www.patreon.com/cw/the_tango)**. Download the port at [tangos.dev/downloads](https://tangos.dev/downloads).
+
 ## Support MaryNCRT Projects
 
-This project is part of **MaryNCRT Projects**: free, open-source native PC ports of classic games, built through clean-room reverse engineering. Everything is and always will be free.
+This mod creator is made by **MaryNCRT Projects**, which builds free, open-source native PC ports of classic games through clean-room reverse engineering. Everything is and always will be free.
 
 If you would like to help, you can support the work on Patreon: **[patreon.com/MaryNCRTProjects](https://www.patreon.com/cw/MaryNCRTProjects)**
 

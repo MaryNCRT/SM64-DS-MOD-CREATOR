@@ -117,6 +117,10 @@ npm run dist
 
 En desarrollo. Pendiente de probar a fondo dentro del juego con modelos importados.
 
+## Apoya el port de SM64DS
+
+El port con el que funciona esta herramienta es obra de **[tangos](https://github.com/tangosdev)** ([sm64ds-pc-port](https://github.com/tangosdev/sm64ds-pc-port)). Si te gusta, apoya su trabajo en Patreon: **[patreon.com/the_tango](https://www.patreon.com/cw/the_tango)**. Descarga el port en [tangos.dev/downloads](https://tangos.dev/downloads).
+
 ## Licencia
 
 GPL-2.0-or-later (ver `LICENSE`). Incluye código del launcher del port de UMK3 y, a través de él, de Blender.
